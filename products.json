@@ -234,11 +234,11 @@
     "slug": "product-04",
     "translations": {
       "en": {
-        "name": "Titanium Coated Glass Intraoral Mirrors",
-        "shortDescription": "High definition double-sided front surface mirrors with titanium coating",
-        "description": "High quality, autoclavable, double-sided, front surface, and hand-finished photographic intra-oral mirrors. Titanium coating offers a high definition of the reflected image (close to 80%). Provides higher reflectivity than chrome, rhodium, or polished metal mirrors. This means a brighter image that is easier to focus on when taking occlusal and buccal mirror shots. It is also more durable than chromium and rhodium-coated mirrors. Front surface coating eliminates the double image/ghosting effect and distortion of second surface mirrors.",
+        "name": "Crystal Clear UHD Glass Mirrors",
+        "shortDescription": "High definition double-sided front surface mirrors with Crystal Clear UHD AntiFog+ coating",
+        "description": "Photodent Crystal Clear UHD AntiFog+ double-sided intraoral dental photography mirrors are crafted from SCHOTT optical-grade glass from Germany with a front-surface dielectric high-reflectance coating on both sides for bright, distortion-free reflections. A hydrophobic nano-coating helps shed saliva and misting, while a silicone handle provides a secure, comfortable grip on the Lingual and Buccal shapes (Occlusal long is supplied without a handle). Available in 3 shapes: Occlusal long, Lingual, and Buccal.",
         "features": [
-          "High definition reflected image (close to 80%)",
+          "High definition reflected image (99%)",
           "Higher reflectivity than chrome, rhodium, or polished metal mirrors",
           "Brighter image that is easier to focus on",
           "More durable than chromium and rhodium-coated mirrors",
@@ -248,14 +248,14 @@
           "Hand-finished quality"
         ],
         "care": "Cleaning, sterilization and storage must be done with care. We recommend storing and autoclaving mirrors in cassettes.",
-        "tags": ["Titanium Coated", "Front Surface", "High Definition", "Autoclavable"]
+        "tags": ["Crystal Clear UHD", "Double sided", "AntiFog+", "Autoclavable"]
       },
       "pl": {
-        "name": "Lustra Wewnątrzustne ze Szkła z Powłoką Tytanową",
-        "shortDescription": "Wysokiej rozdzielczości dwustronne lustra przedniej powierzchni z powłoką tytanową",
-        "description": "Wysokiej jakości, autoklawowalne, dwustronne, przedniej powierzchni i ręcznie wykończone fotograficzne lustra wewnątrzustne. Powłoka tytanowa oferuje wysoką rozdzielczość odbitego obrazu (blisko 80%). Zapewnia wyższą odblaską niż lustra chromowane, rodowane lub polerowane metalowe. Oznacza to jaśniejszy obraz, na którym łatwiej się skupić podczas wykonywania zdjęć okluzyjnych i policzkowych. Jest również bardziej trwały niż lustra pokryte chromem i rodem.",
+        "name": "Lustra Wewnątrzustne ze Szkła z Powłoką Ultra Jasną",
+        "shortDescription": "Wysokiej rozdzielczości dwustronne lustra przedniej powierzchni z powłoką UHD",
+        "description": "Wysokiej jakości, autoklawowalne, dwustronne, przedniej powierzchni i ręcznie wykończone fotograficzne lustra wewnątrzustne. Ultra jasna powłoka oferuje wysoką rozdzielczość odbitego obrazu (99%). Zapewnia wyższą odblaską niż lustra chromowane, rodowane lub polerowane metalowe. Oznacza to jaśniejszy obraz, na którym łatwiej się skupić podczas wykonywania zdjęć okluzyjnych i policzkowych. Jest również bardziej trwały niż lustra pokryte chromem i rodem.",
         "features": [
-          "Wysokiej rozdzielczości odbity obraz (blisko 80%)",
+          "Wysokiej rozdzielczości odbity obraz (99%)",
           "Wyższa odblaską niż lustra chromowane, rodowane lub polerowane metalowe",
           "Jaśniejszy obraz łatwiejszy do skupienia",
           "Bardziej trwały niż lustra pokryte chromem i rodem",
@@ -268,11 +268,11 @@
         "tags": ["Pokryty Tytanem", "Przednia Powierzchnia", "Wysoka Rozdzielczość", "Autoklawowalny"]
       },
       "es": {
-        "name": "Espejos Intraorales de Vidrio con Recubrimiento de Titanio",
-        "shortDescription": "Espejos de superficie frontal de doble cara de alta definición con recubrimiento de titanio",
-        "description": "Espejos intraorales fotográficos de alta calidad, autoclavables, de doble cara, superficie frontal y acabados a mano. El recubrimiento de titanio ofrece una alta definición de la imagen reflejada (cerca del 80%). Proporciona mayor reflectividad que los espejos de cromo, rodio o metal pulido. Esto significa una imagen más brillante que es más fácil de enfocar al tomar fotos de espejo oclusal y bucal. También es más duradero que los espejos recubiertos de cromo y rodio.",
+        "name": "Espejos Intraorales de Vidrio con Recubrimiento de UHD",
+        "shortDescription": "Espejos de superficie frontal de doble cara de alta definición con recubrimiento de UHD",
+        "description": "Espejos intraorales fotográficos de alta calidad, autoclavables, de doble cara, superficie frontal y acabados a mano. El recubrimiento de UHD ofrece una alta definición de la imagen reflejada (99%). Proporciona mayor reflectividad que los espejos de cromo, rodio o metal pulido. Esto significa una imagen más brillante que es más fácil de enfocar al tomar fotos de espejo oclusal y bucal. También es más duradero que los espejos recubiertos de cromo y rodio.",
         "features": [
-          "Imagen reflejada de alta definición (cerca del 80%)",
+          "Imagen reflejada de alta definición (cerca del 99%)",
           "Mayor reflectividad que espejos de cromo, rodio o metal pulido",
           "Imagen más brillante que es más fácil de enfocar",
           "Más duradero que espejos recubiertos de cromo y rodio",
@@ -282,7 +282,7 @@
           "Calidad acabada a mano"
         ],
         "care": "La limpieza, esterilización y almacenamiento deben hacerse con cuidado. Recomendamos almacenar y autoclavear espejos en casetes.",
-        "tags": ["Recubrimiento de Titanio", "Superficie Frontal", "Alta Definición", "Autoclavable"]
+        "tags": ["Recubrimiento de UHD", "Superficie Frontal", "Alta Definición", "Autoclavable"]
       }
     },
     "images": [
