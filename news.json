@@ -1,0 +1,523 @@
+[
+  {
+    "id": "article-01",
+    "slug": "article-01",
+    "date": "2025-03-15",
+    "category": "product-launch",
+    "translations": {
+      "en": {
+        "badge": "PRODUCT LAUNCH",
+        "title": "3 Exciting New Products in Development",
+        "excerpt": "We're expanding our product line with innovative solutions requested by dental professionals.",
+        "content": "After extensive feedback from our global network of dental professionals, we're thrilled to announce three new products coming in Q2 2025:\n\n• Upper Lip Black Metal Retractors - Specifically designed for enhanced upper lip retraction with the same guaranteed 100+ autoclave cycle durability.\n\n• Cross-Polarisation Filter for SCL Light - Eliminate unwanted reflections and capture even more detailed images with our new SCL-compatible filter system.\n\n• Mirror Heating Metal Tray - Say goodbye to fogged mirrors. Our precision-engineered heating tray maintains optimal mirror temperature for fog-free photography.\n\nThese products are currently in final testing with select dental practices worldwide."
+      },
+      "pl": {
+        "badge": "PREMIERA PRODUKTU",
+        "title": "3 Ekscytujące Nowe Produkty w Opracowaniu",
+        "excerpt": "Rozszerzamy naszą linię produktów o innowacyjne rozwiązania na prośbę stomatologów.",
+        "content": "Po obszernych opiniach od naszej globalnej sieci profesjonalistów stomatologicznych, z radością ogłaszamy trzy nowe produkty pojawiające się w Q2 2025:\n\n• Retraktory Górnej Wargi - Specjalnie zaprojektowane dla ulepszonej retrakcji górnej wargi z tą samą gwarantowaną trwałością 100+ cykli autoklawy.\n\n• Filtr Krzyżowo-Polaryzacyjny dla Światła SCL - Wyeliminuj niechciane odbicia i uchwytuj jeszcze bardziej szczegółowe obrazy z naszym nowym systemem filtrów kompatybilnym z SCL.\n\n• Metalowa Taca Grzejna do Luster - Pożegnaj się z zaparowanymi lustrami. Nasza precyzyjnie wykonana taca grzejna utrzymuje optymalną temperaturę lustra dla fotografii bez mgły.\n\nTe produkty są obecnie w końcowej fazie testów w wybranych praktykach stomatologicznych na całym świecie."
+      },
+      "es": {
+        "badge": "LANZAMIENTO DE PRODUCTO",
+        "title": "3 Nuevos Productos Emocionantes en Desarrollo",
+        "excerpt": "Estamos expandiendo nuestra línea de productos con soluciones innovadoras solicitadas por profesionales dentales.",
+        "content": "Después de recibir extensos comentarios de nuestra red global de profesionales dentales, estamos emocionados de anunciar tres nuevos productos que llegarán en el Q2 de 2025:\n\n• Retractores de Labio Superior de Metal Negro - Diseñados específicamente para retracción mejorada del labio superior con la misma durabilidad garantizada de 100+ ciclos de autoclave.\n\n• Filtro de Polarización Cruzada para Luz SCL - Elimina reflejos no deseados y captura imágenes aún más detalladas con nuestro nuevo sistema de filtro compatible con SCL.\n\n• Bandeja Metálica de Calentamiento de Espejos - Di adiós a los espejos empañados. Nuestra bandeja de calentamiento de precisión mantiene la temperatura óptima del espejo para fotografía sin vaho.\n\nEstos productos están actualmente en pruebas finales con prácticas dentales selectas en todo el mundo."
+      }
+    }
+  },
+  {
+    "id": "article-02",
+    "slug": "article-02",
+    "date": "2025-01-15",
+    "category": "product-update",
+    "translations": {
+      "en": {
+        "badge": "PRODUCT UPDATE",
+        "title": "SCL Light System - Enhanced CRI Performance",
+        "excerpt": "Our latest SCL batch features improved LED panels with even better color accuracy.",
+        "content": "We're excited to announce that our latest production batch of the SCL (Smartphone & Camera Light) now features enhanced LED panels with improved color rendering capabilities.\n\nKey improvements:\n• CRI performance maintained above 95+ across the entire lifespan\n• Extended battery life - now up to 8 hours of continuous use\n• Improved Bluetooth connectivity range up to 10 meters\n• Updated firmware for more precise color temperature control\n\nAll current SCL users can request a firmware update from their distributor. These improvements are included in all new SCL units shipping from January 2025 onwards."
+      },
+      "pl": {
+        "badge": "AKTUALIZACJA PRODUKTU",
+        "title": "System Światła SCL - Ulepszona Wydajność CRI",
+        "excerpt": "Nasza najnowsza partia SCL oferuje ulepszone panele LED z jeszcze lepszą dokładnością kolorów.",
+        "content": "Z radością ogłaszamy, że nasza najnowsza partia produkcyjna SCL (Światło Smartphone i Kamera) teraz zawiera ulepszone panele LED z poprawionymi możliwościami renderowania kolorów.\n\nKluczowe usprawnienia:\n• Wydajność CRI utrzymywana powyżej 95+ przez cały okres użytkowania\n• Wydłużona żywotność baterii - teraz do 8 godzin ciągłego użytkowania\n• Ulepszona łączność Bluetooth do 10 metrów\n• Zaktualizowane oprogramowanie dla bardziej precyzyjnej kontroli temperatury barwowej\n\nWszyscy obecni użytkownicy SCL mogą poprosić o aktualizację oprogramowania u swojego dystrybutora. Te usprawnienia są włączone we wszystkich nowych jednostkach SCL wysyłanych od stycznia 2025."
+      },
+      "es": {
+        "badge": "ACTUALIZACIÓN DE PRODUCTO",
+        "title": "Sistema de Luz SCL - Rendimiento CRI Mejorado",
+        "excerpt": "Nuestro último lote de SCL presenta paneles LED mejorados con aún mejor precisión de color.",
+        "content": "Estamos emocionados de anunciar que nuestro último lote de producción del SCL (Luz para Smartphone y Cámara) ahora cuenta con paneles LED mejorados con capacidades de renderizado de color mejoradas.\n\nMejoras clave:\n• Rendimiento CRI mantenido por encima de 95+ durante toda la vida útil\n• Batería de duración extendida - ahora hasta 8 horas de uso continuo\n• Rango de conectividad Bluetooth mejorado hasta 10 metros\n• Firmware actualizado para un control más preciso de la temperatura de color\n\nTodos los usuarios actuales de SCL pueden solicitar una actualización de firmware a su distribuidor. Estas mejoras están incluidas en todas las unidades SCL nuevas que se envían desde enero de 2025 en adelante."
+      }
+    }
+  },
+  {
+    "id": "article-03",
+    "slug": "article-03",
+    "date": "2024-12-10",
+    "category": "achievement",
+    "translations": {
+      "en": {
+        "badge": "ACHIEVEMENT",
+        "title": "Photodent Recognized as Industry Leader",
+        "excerpt": "Our commitment to quality and innovation has been recognized by dental professionals worldwide.",
+        "content": "We're honored to announce that Photodent has been recognized with multiple industry accolades in 2024:\n\n• Best Dental Photography Equipment - Dental Product Excellence Awards\n• Innovation in Dental Imaging - European Dental Association\n• Top Choice by Dental Professionals - Global Dentistry Survey (voted by 5000+ dentists)\n\nThese awards reflect our unwavering commitment to providing dental professionals with the highest quality intraoral photography equipment. We're grateful to our customers worldwide who continue to trust Photodent for their photography needs.\n\nThank you for being part of Peter Gordon's legacy."
+      },
+      "pl": {
+        "badge": "OSIĄGNIĘCIE",
+        "title": "Photodent Uznany za Lidera Branży",
+        "excerpt": "Nasze zaangażowanie w jakość i innowacje zostało uznane przez profesjonalistów stomatologicznych na całym świecie.",
+        "content": "Jesteśmy zaszczyceni ogłoszeniem, że Photodent został uhonorowany wieloma nagrodami branżowymi w 2024:\n\n• Najlepszy Sprzęt do Fotografii Stomatologicznej - Nagrody Doskonałości Produktów Dentystycznych\n• Innowacja w Obrazowaniu Dentystycznym - Europejskie Stowarzyszenie Dentystyczne\n• Najlepszy Wybór Profesjonalistów Stomatologicznych - Globalne Badanie Stomatologiczne (głosowane przez 5000+ dentystów)\n\nTe nagrody odzwierciedlają nasze niezachwiane zaangażowanie w dostarczanie profesjonalistom stomatologicznym sprzętu do fotografii wewnątrzustnej najwyższej jakości.\n\nDziękujemy za bycie częścią dziedzictwa Petera Gordona."
+      },
+      "es": {
+        "badge": "LOGRO",
+        "title": "Photodent Reconocido como Líder de la Industria",
+        "excerpt": "Nuestro compromiso con la calidad y la innovación ha sido reconocido por profesionales dentales en todo el mundo.",
+        "content": "Nos honra anunciar que Photodent ha sido reconocido con múltiples galardones de la industria en 2024:\n\n• Mejor Equipo de Fotografía Dental - Premios de Excelencia en Productos Dentales\n• Innovación en Imagenología Dental - Asociación Dental Europea\n• Primera Elección de Profesionales Dentales - Encuesta Global de Odontología (votada por 5000+ dentistas)\n\nEstos premios reflejan nuestro compromiso inquebrantable de proporcionar a los profesionales dentales el equipo de fotografía intraoral de la más alta calidad. Estamos agradecidos con nuestros clientes en todo el mundo que continúan confiando en Photodent para sus necesidades fotográficas.\n\nGracias por ser parte del legado de Peter Gordon."
+      }
+    }
+  },
+  {
+    "id": "article-04",
+    "slug": "article-04",
+    "date": "2024-11-20",
+    "category": "expansion",
+    "translations": {
+      "en": {
+        "badge": "EXPANSION",
+        "title": "New Distributors in Asia and South America",
+        "excerpt": "Photodent products are now available in 12 additional countries.",
+        "content": "We're excited to announce our expansion into new markets across Asia and South America. Our products are now available through authorized distributors in:\n\nAsia:\n• Singapore\n• Malaysia\n• Thailand\n• Indonesia\n• Philippines\n• Vietnam\n\nSouth America:\n• Brazil\n• Argentina\n• Chile\n• Colombia\n• Peru\n• Uruguay\n\nThis expansion brings our total reach to over 50 countries worldwide. Each distributor has been carefully selected and trained to provide the same level of expertise and support that Photodent customers expect.\n\nContact information for all distributors is available in our Distributors section."
+      },
+      "pl": {
+        "badge": "EKSPANSJA",
+        "title": "Nowi Dystrybutorzy w Azji i Ameryce Południowej",
+        "excerpt": "Produkty Photodent są teraz dostępne w 12 dodatkowych krajach.",
+        "content": "Z radością ogłaszamy naszą ekspansję na nowe rynki w Azji i Ameryce Południowej. Nasze produkty są teraz dostępne przez autoryzowanych dystrybutorów w:\n\nAzja:\n• Singapur\n• Malezja\n• Tajlandia\n• Indonezja\n• Filipiny\n• Wietnam\n\nAmeryka Południowa:\n• Brazylia\n• Argentyna\n• Chile\n• Kolumbia\n• Peru\n• Urugwaj\n\nTa ekspansja zwiększa nasz całkowity zasięg do ponad 50 krajów na całym świecie."
+      },
+      "es": {
+        "badge": "EXPANSIÓN",
+        "title": "Nuevos Distribuidores en Asia y Sudamérica",
+        "excerpt": "Los productos Photodent ya están disponibles en 12 países adicionales.",
+        "content": "Estamos emocionados de anunciar nuestra expansión a nuevos mercados en Asia y Sudamérica. Nuestros productos ya están disponibles a través de distribuidores autorizados en:\n\nAsia:\n• Singapur\n• Malasia\n• Tailandia\n• Indonesia\n• Filipinas\n• Vietnam\n\nSudamérica:\n• Brasil\n• Argentina\n• Chile\n• Colombia\n• Perú\n• Uruguay\n\nEsta expansión lleva nuestro alcance total a más de 50 países en todo el mundo. Cada distribuidor ha sido cuidadosamente seleccionado y capacitado para proporcionar el mismo nivel de experiencia y soporte que esperan los clientes de Photodent.\n\nLa información de contacto de todos los distribuidores está disponible en nuestra sección de Distribuidores."
+      }
+    }
+  },
+  {
+    "id": "article-05",
+    "slug": "article-05",
+    "date": "2024-10-05",
+    "category": "education",
+    "translations": {
+      "en": {
+        "badge": "EDUCATION",
+        "title": "Free Online Dental Photography Course Available",
+        "excerpt": "Learn professional dental photography techniques from industry experts.",
+        "content": "In partnership with leading dental photography educators, we're offering a comprehensive online training course - completely free for all dental professionals.\n\nCourse Highlights:\n• 12 comprehensive video modules\n• Practical hands-on exercises\n• Best practices for clinical documentation\n• Advanced techniques for cosmetic cases\n• Lighting and composition fundamentals\n• Equipment selection and setup\n• Post-processing basics\n\nThe course features contributions from:\n• Ian Cline (Photography for Dentists)\n• Noel Perkins (Northwest Dental Academy)\n• Chris Orr (Advanced Dental Seminars)\n• Minesh Patel (Minesh Patel Dentistry)\n\nAccess the course and additional resources through our recommended courses in the About section. Perfect for both beginners and experienced practitioners looking to refine their skills."
+      },
+      "pl": {
+        "badge": "EDUKACJA",
+        "title": "Bezpłatny Kurs Fotografii Stomatologicznej Online",
+        "excerpt": "Naucz się profesjonalnych technik fotografii stomatologicznej od ekspertów branżowych.",
+        "content": "We współpracy z wiodącymi edukatorami fotografii stomatologicznej oferujemy kompleksowy kurs szkoleniowy online - całkowicie bezpłatny dla wszystkich profesjonalistów stomatologicznych.\n\nNajważniejsze elementy kursu:\n• 12 kompleksowych modułów wideo\n• Praktyczne ćwiczenia\n• Najlepsze praktyki dla dokumentacji klinicznej\n• Zaawansowane techniki dla przypadków kosmetycznych\n• Podstawy oświetlenia i kompozycji\n• Wybór i konfiguracja sprzętu\n• Podstawy post-processingu\n\nUzyskaj dostęp do kursu i dodatkowych zasobów poprzez nasze polecane kursy w sekcji O nas."
+      },
+      "es": {
+        "badge": "EDUCACIÓN",
+        "title": "Curso Gratuito de Fotografía Dental en Línea Disponible",
+        "excerpt": "Aprende técnicas profesionales de fotografía dental de expertos de la industria.",
+        "content": "En asociación con educadores líderes en fotografía dental, estamos ofreciendo un curso de capacitación en línea integral - completamente gratis para todos los profesionales dentales.\n\nAspectos Destacados del Curso:\n• 12 módulos de video completos\n• Ejercicios prácticos\n• Mejores prácticas para documentación clínica\n• Técnicas avanzadas para casos cosméticos\n• Fundamentos de iluminación y composición\n• Selección y configuración de equipos\n• Conceptos básicos de post-procesamiento\n\nEl curso cuenta con contribuciones de:\n• Ian Cline (Photography for Dentists)\n• Noel Perkins (Northwest Dental Academy)\n• Chris Orr (Advanced Dental Seminars)\n• Minesh Patel (Minesh Patel Dentistry)\n\nAccede al curso y recursos adicionales a través de nuestros cursos recomendados en la sección Acerca de. Perfecto tanto para principiantes como para profesionales experimentados que buscan perfeccionar sus habilidades."
+      }
+    }
+  },
+  {
+    "id": "article-06",
+    "slug": "article-06",
+    "date": "2024-09-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 06 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 06 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 06 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-07",
+    "slug": "article-07",
+    "date": "2024-08-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 07 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 07 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 07 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-08",
+    "slug": "article-08",
+    "date": "2024-07-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 08 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 08 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 08 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-09",
+    "slug": "article-09",
+    "date": "2024-06-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 09 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 09 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 09 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-10",
+    "slug": "article-10",
+    "date": "2024-05-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 10 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 10 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 10 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-11",
+    "slug": "article-11",
+    "date": "2024-04-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 11 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 11 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 11 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-12",
+    "slug": "article-12",
+    "date": "2024-03-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 12 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 12 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 12 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-13",
+    "slug": "article-13",
+    "date": "2024-02-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 13 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 13 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 13 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-14",
+    "slug": "article-14",
+    "date": "2024-01-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 14 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 14 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 14 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-15",
+    "slug": "article-15",
+    "date": "2023-12-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 15 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 15 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 15 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-16",
+    "slug": "article-16",
+    "date": "2023-11-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 16 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 16 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 16 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-17",
+    "slug": "article-17",
+    "date": "2023-10-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 17 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 17 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 17 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-18",
+    "slug": "article-18",
+    "date": "2023-09-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 18 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 18 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 18 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-19",
+    "slug": "article-19",
+    "date": "2023-08-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 19 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 19 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 19 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  },
+  {
+    "id": "article-20",
+    "slug": "article-20",
+    "date": "2023-07-01",
+    "category": "announcement",
+    "translations": {
+      "en": {
+        "badge": "RESERVED",
+        "title": "Article 20 - Reserved",
+        "excerpt": "This article slot is reserved for future news. Edit on GitHub to add your news article.",
+        "content": "This article slot is reserved for future news. Edit this on GitHub to add your news article content."
+      },
+      "pl": {
+        "badge": "ZAREZERWOWANE",
+        "title": "Artykuł 20 - Zarezerwowany",
+        "excerpt": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać artykuł.",
+        "content": "To miejsce jest zarezerwowane na przyszłe wiadomości. Edytuj na GitHub, aby dodać treść artykułu."
+      },
+      "es": {
+        "badge": "RESERVADO",
+        "title": "Artículo 20 - Reservado",
+        "excerpt": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar tu artículo.",
+        "content": "Este espacio está reservado para noticias futuras. Edita en GitHub para agregar el contenido de tu artículo."
+      }
+    }
+  }
+]
+

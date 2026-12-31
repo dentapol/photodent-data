@@ -1,0 +1,794 @@
+[
+  {
+    "slug": "product-01",
+    "translations": {
+      "en": {
+        "name": "Black Metal Cheek Retractors",
+        "shortDescription": "Corrosion-resistant and bio-compatible black coating, fully autoclavable",
+        "description": "It took us 6 months of development and research to achieve a corrosion-resistant and bio-compatible black coating, which is fully autoclavable. Double-ended metal cheek retractor with a smooth black finish. Guaranteed to withstand 100+ autoclaving sessions. Ideal for intra-oral photography, oral or laser surgery. These retractors are made from non-magnetic medical grade stainless steel and coloured using a special method of coating which ensures a long-lasting black colour and also makes a more pleasant feel for a patient.",
+        "features": [
+          "Corrosion-resistant and bio-compatible",
+          "Guaranteed 100+ autoclaving sessions",
+          "Non-magnetic medical grade stainless steel",
+          "Special black coating for durability",
+          "Various versions available"
+        ],
+        "variants": [
+          "Double-ended with V-shape end for better visibility of molars",
+          "Double-ended with C-shape ideal for frontal views",
+          "Double C-shape, with small and large end",
+          "Columbia lip retractor, with small and large end",
+          "Half cut upper lip retractors",
+          "Upper lip retractors (coming soon)"
+        ],
+        "tags": ["Autoclavable", "Medical Grade", "Bio-compatible", "100+ Cycles"]
+      },
+      "pl": {
+        "name": "Czarne Metalowe Rozciągacze Policzka",
+        "shortDescription": "Powłoka odporna na korozję i biokompatybilna, w pełni autoklawowalna",
+        "description": "Zajęło nam 6 miesięcy rozwoju i badań, aby osiągnąć odporną na korozję i biokompatybilną czarną powłokę, która jest w pełni autoklawowalna. Dwustronny metalowy rozciągacz policzka z gładkim czarnym wykończeniem. Gwarantowana wytrzymałość na 100+ sesji autoklawowania. Idealny do fotografii wewnątrzustnej, chirurgii jamy ustnej lub laserowej.",
+        "features": [
+          "Odporna na korozję i biokompatybilna",
+          "Gwarantowane 100+ sesji autoklawowania",
+          "Niemagnetyczna stal nierdzewna medyczna",
+          "Specjalna czarna powłoka dla trwałości",
+          "Dostępne różne wersje"
+        ],
+        "variants": [
+          "Dwustronny z końcówką w kształcie V dla lepszej widoczności zębów trzonowych",
+          "Dwustronny z kształtem C idealny do widoków czołowych",
+          "Podwójny kształt C, z małym i dużym końcem",
+          "Rozciągacz warg Columbia, z małym i dużym końcem",
+          "Rozciągacze górnej wargi na wpół przecięte",
+          "Rozciągacze górnej wargi (wkrótce)"
+        ],
+        "tags": ["Autoklawowalny", "Medyczny", "Biokompatybilny", "100+ Cykli"]
+      },
+      "es": {
+        "name": "Retractores de Mejilla de Metal Negro",
+        "shortDescription": "Recubrimiento negro resistente a la corrosión y biocompatible, completamente autoclavable",
+        "description": "Nos tomó 6 meses de desarrollo e investigación lograr un recubrimiento negro resistente a la corrosión y biocompatible, que es completamente autoclavable. Retractor de mejilla de metal de doble extremo con acabado negro liso. Garantizado para soportar más de 100 sesiones de autoclave. Ideal para fotografía intraoral, cirugía oral o láser. Estos retractores están hechos de acero inoxidable de grado médico no magnético y coloreados usando un método especial de recubrimiento que asegura un color negro duradero y también proporciona una sensación más agradable para el paciente.",
+        "features": [
+          "Resistente a la corrosión y biocompatible",
+          "Garantizado más de 100 sesiones de autoclave",
+          "Acero inoxidable de grado médico no magnético",
+          "Recubrimiento negro especial para durabilidad",
+          "Diversas versiones disponibles"
+        ],
+        "variants": [
+          "Doble extremo con extremo en forma de V para mejor visibilidad de molares",
+          "Doble extremo con forma C ideal para vistas frontales",
+          "Doble forma C, con extremo pequeño y grande",
+          "Retractor de labio Columbia, con extremo pequeño y grande",
+          "Retractores de labio superior cortados por la mitad",
+          "Retractores de labio superior (próximamente)"
+        ],
+        "tags": ["Autoclavable", "Grado Médico", "Biocompatible", "100+ Ciclos"]
+      }
+    },
+    "images": [
+      "/products/prod1-1.webp",
+      "/products/prod1-2.webp",
+      "/products/prod1-3.webp"
+    ],
+    "category": "retractors"
+  },
+  {
+    "slug": "product-02",
+    "translations": {
+      "en": {
+        "name": "SCL - Smartphone & Camera Light",
+        "shortDescription": "The newest invention in dental photography - turn your phone into a professional photography set",
+        "description": "Smartphone & camera light. A very easy to use plug & play device that will turn your phone into a professional photography set. It will allow you to drastically improve your results with the camera of your smartphone. Features two high CRI 95+ rotatable LED panels with latest generation Daylight LEDs: 12 warm and 12 cold LEDs. The position of the LED panels can be easily adjusted with just one hand, thanks to a specially designed spring mechanism.",
+        "features": [
+          "Two high CRI 95+ rotatable LED panels",
+          "Latest generation Daylight LEDs: 12 warm and 12 cold LEDs",
+          "Adjustable light intensity and colour temperature",
+          "LED panels remember the last used settings",
+          "USB-C charging with one-hand operation",
+          "Bluetooth connectivity",
+          "Universal adapter fits smartphones 55-85mm wide",
+          "Light and well-balanced alloy construction",
+          "Compatible with some DSLR cameras"
+        ],
+        "included": [
+          "Dual USB charger",
+          "Split charging cable",
+          "Universal adapter",
+          "Sterilization instructions"
+        ],
+        "tags": ["High CRI 95+", "USB-C", "Bluetooth", "Smartphone Compatible"]
+      },
+      "pl": {
+        "name": "SCL - Światło Smartphone i Kamera",
+        "shortDescription": "Najnowszy wynalazek w fotografii stomatologicznej - zamień swój telefon w profesjonalny zestaw fotograficzny",
+        "description": "Światło do smartfona i aparatu. Bardzo łatwe w użyciu urządzenie plug & play, które zamieni Twój telefon w profesjonalny zestaw fotograficzny. Pozwoli Ci drastycznie poprawić wyniki z kamerą Twojego smartfona. Posiada dwa obrotowe panele LED o wysokim CRI 95+ z najnowszej generacji diodami Daylight LED: 12 ciepłych i 12 zimnych diod LED.",
+        "features": [
+          "Dwa obrotowe panele LED o wysokim CRI 95+",
+          "Najnowsza generacja diod Daylight LED: 12 ciepłych i 12 zimnych",
+          "Regulowana intensywność światła i temperatura barwowa",
+          "Panele LED zapamiętują ostatnie ustawienia",
+          "Ładowanie USB-C z obsługą jedną ręką",
+          "Łączność Bluetooth",
+          "Uniwersalny adapter pasuje do smartfonów 55-85mm szerokości",
+          "Lekka i dobrze wyważona konstrukcja ze stopu",
+          "Kompatybilny z niektórymi aparatami DSLR"
+        ],
+        "included": [
+          "Podwójna ładowarka USB",
+          "Podzielony kabel ładujący",
+          "Uniwersalny adapter",
+          "Instrukcje sterylizacji"
+        ],
+        "tags": ["Wysokie CRI 95+", "USB-C", "Bluetooth", "Kompatybilny ze smartfonem"]
+      },
+      "es": {
+        "name": "SCL - Luz para Smartphone y Cámara",
+        "shortDescription": "El invento más nuevo en fotografía dental - convierte tu teléfono en un set fotográfico profesional",
+        "description": "Luz para smartphone y cámara. Un dispositivo plug & play muy fácil de usar que convertirá tu teléfono en un set fotográfico profesional. Te permitirá mejorar drásticamente tus resultados con la cámara de tu smartphone. Cuenta con dos paneles LED rotativos de alto CRI 95+ con LEDs Daylight de última generación: 12 LEDs cálidos y 12 fríos.",
+        "features": [
+          "Dos paneles LED rotativos de alto CRI 95+",
+          "Última generación de LEDs Daylight: 12 cálidos y 12 fríos",
+          "Intensidad de luz y temperatura de color ajustables",
+          "Los paneles LED recuerdan la última configuración utilizada",
+          "Carga USB-C con operación de una mano",
+          "Conectividad Bluetooth",
+          "Adaptador universal se ajusta a smartphones de 55-85mm de ancho",
+          "Construcción ligera y bien balanceada de aleación",
+          "Compatible con algunas cámaras DSLR"
+        ],
+        "included": [
+          "Cargador USB dual",
+          "Cable de carga dividido",
+          "Adaptador universal",
+          "Instrucciones de esterilización"
+        ],
+        "tags": ["Alto CRI 95+", "USB-C", "Bluetooth", "Compatible con Smartphone"]
+      }
+    },
+    "images": [
+      "/products/prod2-1.webp",
+      "/products/prod2-2.webp"
+    ],
+    "category": "lighting"
+  },
+  {
+    "slug": "product-03",
+    "translations": {
+      "en": {
+        "name": "Black Silicone Flexible Contrastors",
+        "shortDescription": "Facilitates acquisition of completely black background for dental photographs",
+        "description": "PhotoDent Flexible Contrastors facilitates the acquisition of a completely black background when taking dental photographs. Using contrastors makes the image more presentable for patients, lectures and publications. The Anterior Contraster can also help show incisal translucency. The contrasters are also useful when examining cervical caries or monitoring shade change during bleaching. Their ergonomic bendable shape allows easy manipulation and handling by the photographer, as well as self-positioning by the patient where necessary.",
+        "features": [
+          "Can be folded at 30° to 45° angles and folded back many times",
+          "Latex free and hypoallergenic",
+          "Enhances digital photography of aesthetic cases",
+          "Comfortable for the patient",
+          "Autoclavable",
+          "Resistant to alcohols, phenols, glutaldehyde and mercury free disinfectants",
+          "Made of malleable metal covered with PlastiMed",
+          "Medical grade latex-free black silicone material",
+          "Opaque with optimised anti-reflection performance"
+        ],
+        "shapes": [
+          "Anterior",
+          "Buccal",
+          "Occlusal"
+        ],
+        "tags": ["Latex Free", "Hypoallergenic", "Flexible", "Autoclavable"]
+      },
+      "pl": {
+        "name": "Czarne Silikonowe Elastyczne Kontrastory",
+        "shortDescription": "Ułatwia uzyskanie całkowicie czarnego tła dla zdjęć stomatologicznych",
+        "description": "Elastyczne Kontrastory PhotoDent ułatwiają uzyskanie całkowicie czarnego tła podczas robienia zdjęć stomatologicznych. Używanie kontrasorów sprawia, że obraz jest bardziej prezentacyjny dla pacjentów, wykładów i publikacji. Kontrastor przedni może również pomóc pokazać przezierność brzegową. Kontrastory są również przydatne podczas badania próchnicy szyjki lub monitorowania zmiany odcienia podczas wybielania.",
+        "features": [
+          "Może być składany pod kątem 30° do 45° i wielokrotnie składany z powrotem",
+          "Bezlateksowy i hipoalergiczny",
+          "Wzmacnia fotografię cyfrową przypadków estetycznych",
+          "Wygodny dla pacjenta",
+          "Autoklawowalny",
+          "Odporny na alkohole, fenole, glutaraldehyd i środki dezynfekujące bez rtęci",
+          "Wykonany z podatnego metalu pokrytego PlastiMed",
+          "Medyczny bezlateksowy czarny materiał silikonowy",
+          "Nieprzezroczysty z optymalizowaną wydajnością antyrefleksyjną"
+        ],
+        "shapes": [
+          "Przedni",
+          "Policzkowy",
+          "Okluzyjny"
+        ],
+        "tags": ["Bezlateksowy", "Hipoalergiczny", "Elastyczny", "Autoklawowalny"]
+      },
+      "es": {
+        "name": "Contrastores Flexibles de Silicona Negra",
+        "shortDescription": "Facilita la adquisición de un fondo completamente negro para fotografías dentales",
+        "description": "Los Contrastores Flexibles PhotoDent facilitan la adquisición de un fondo completamente negro al tomar fotografías dentales. El uso de contrastores hace que la imagen sea más presentable para pacientes, conferencias y publicaciones. El Contraster Anterior también puede ayudar a mostrar la translucidez incisal. Los contrastores también son útiles al examinar caries cervicales o monitorear cambios de color durante el blanqueamiento.",
+        "features": [
+          "Se puede doblar en ángulos de 30° a 45° y doblar hacia atrás muchas veces",
+          "Libre de látex e hipoalergénico",
+          "Mejora la fotografía digital de casos estéticos",
+          "Cómodo para el paciente",
+          "Autoclavable",
+          "Resistente a alcoholes, fenoles, glutaraldehído y desinfectantes libres de mercurio",
+          "Hecho de metal maleable cubierto con PlastiMed",
+          "Material de silicona negra de grado médico libre de látex",
+          "Opaco con rendimiento anti-reflexión optimizado"
+        ],
+        "shapes": [
+          "Anterior",
+          "Bucal",
+          "Oclusal"
+        ],
+        "tags": ["Libre de Látex", "Hipoalergénico", "Flexible", "Autoclavable"]
+      }
+    },
+    "images": [
+      "/products/prod3-1.webp",
+      "/products/prod3-2.webp",
+      "/products/prod3-3.webp",
+      "/products/prod3-4.webp"
+    ],
+    "category": "contrastors"
+  },
+  {
+    "slug": "product-04",
+    "translations": {
+      "en": {
+        "name": "Titanium Coated Glass Intraoral Mirrors",
+        "shortDescription": "High definition double-sided front surface mirrors with titanium coating",
+        "description": "High quality, autoclavable, double-sided, front surface, and hand-finished photographic intra-oral mirrors. Titanium coating offers a high definition of the reflected image (close to 80%). Provides higher reflectivity than chrome, rhodium, or polished metal mirrors. This means a brighter image that is easier to focus on when taking occlusal and buccal mirror shots. It is also more durable than chromium and rhodium-coated mirrors. Front surface coating eliminates the double image/ghosting effect and distortion of second surface mirrors.",
+        "features": [
+          "High definition reflected image (close to 80%)",
+          "Higher reflectivity than chrome, rhodium, or polished metal mirrors",
+          "Brighter image that is easier to focus on",
+          "More durable than chromium and rhodium-coated mirrors",
+          "Front surface coating eliminates double image/ghosting effect",
+          "Resistant to repeated sterilizations in autoclave",
+          "Compatible with aluminum handle",
+          "Hand-finished quality"
+        ],
+        "care": "Cleaning, sterilization and storage must be done with care. We recommend storing and autoclaving mirrors in cassettes.",
+        "tags": ["Titanium Coated", "Front Surface", "High Definition", "Autoclavable"]
+      },
+      "pl": {
+        "name": "Lustra Wewnątrzustne ze Szkła z Powłoką Tytanową",
+        "shortDescription": "Wysokiej rozdzielczości dwustronne lustra przedniej powierzchni z powłoką tytanową",
+        "description": "Wysokiej jakości, autoklawowalne, dwustronne, przedniej powierzchni i ręcznie wykończone fotograficzne lustra wewnątrzustne. Powłoka tytanowa oferuje wysoką rozdzielczość odbitego obrazu (blisko 80%). Zapewnia wyższą odblaską niż lustra chromowane, rodowane lub polerowane metalowe. Oznacza to jaśniejszy obraz, na którym łatwiej się skupić podczas wykonywania zdjęć okluzyjnych i policzkowych. Jest również bardziej trwały niż lustra pokryte chromem i rodem.",
+        "features": [
+          "Wysokiej rozdzielczości odbity obraz (blisko 80%)",
+          "Wyższa odblaską niż lustra chromowane, rodowane lub polerowane metalowe",
+          "Jaśniejszy obraz łatwiejszy do skupienia",
+          "Bardziej trwały niż lustra pokryte chromem i rodem",
+          "Powłoka przedniej powierzchni eliminuje efekt podwójnego obrazu/ghostingu",
+          "Odporny na wielokrotne sterylizacje w autoklawie",
+          "Kompatybilny z aluminiowym uchwytem",
+          "Ręcznie wykończona jakość"
+        ],
+        "care": "Czyszczenie, sterylizacja i przechowywanie muszą być wykonywane ostrożnie. Zalecamy przechowywanie i autoklawowanie luster w kasetach.",
+        "tags": ["Pokryty Tytanem", "Przednia Powierzchnia", "Wysoka Rozdzielczość", "Autoklawowalny"]
+      },
+      "es": {
+        "name": "Espejos Intraorales de Vidrio con Recubrimiento de Titanio",
+        "shortDescription": "Espejos de superficie frontal de doble cara de alta definición con recubrimiento de titanio",
+        "description": "Espejos intraorales fotográficos de alta calidad, autoclavables, de doble cara, superficie frontal y acabados a mano. El recubrimiento de titanio ofrece una alta definición de la imagen reflejada (cerca del 80%). Proporciona mayor reflectividad que los espejos de cromo, rodio o metal pulido. Esto significa una imagen más brillante que es más fácil de enfocar al tomar fotos de espejo oclusal y bucal. También es más duradero que los espejos recubiertos de cromo y rodio.",
+        "features": [
+          "Imagen reflejada de alta definición (cerca del 80%)",
+          "Mayor reflectividad que espejos de cromo, rodio o metal pulido",
+          "Imagen más brillante que es más fácil de enfocar",
+          "Más duradero que espejos recubiertos de cromo y rodio",
+          "El recubrimiento de superficie frontal elimina el efecto de imagen doble/fantasma",
+          "Resistente a esterilizaciones repetidas en autoclave",
+          "Compatible con mango de aluminio",
+          "Calidad acabada a mano"
+        ],
+        "care": "La limpieza, esterilización y almacenamiento deben hacerse con cuidado. Recomendamos almacenar y autoclavear espejos en casetes.",
+        "tags": ["Recubrimiento de Titanio", "Superficie Frontal", "Alta Definición", "Autoclavable"]
+      }
+    },
+    "images": [
+      "/products/prod4-1.webp",
+      "/products/prod4-2.webp",
+      "/products/prod4-3.webp"
+    ],
+    "category": "mirrors"
+  },
+  {
+    "slug": "product-05",
+    "translations": {
+      "en": {
+        "name": "Mirror Holder / Handle for Photography Mirrors",
+        "shortDescription": "Allows photos in different positions without touching the mirror",
+        "description": "The holder allows to take photos in different positions without touching the mirror and help to keep finger tips out of the photograph. It is compatible with all our mirrors, which just slide in between the rubber parts. It may also be used with other mirrors whose thickness is 3mm. It is made of conical anodised aluminium with articulated upper part and four rubber parts for fast insertion/removal of mirrors.",
+        "features": [
+          "Compatible with all PhotoDent mirrors",
+          "Works with other 3mm thickness mirrors",
+          "Conical anodised aluminium construction",
+          "Articulated upper part",
+          "Four rubber parts for fast insertion/removal",
+          "Rotates 70°",
+          "Autoclavable",
+          "Keeps fingertips out of photograph"
+        ],
+        "specifications": {
+          "Length": "148mm",
+          "Diameter": "15-20mm",
+          "Weight": "107g",
+          "Rotation": "70°"
+        },
+        "care": "Can be autoclaved, but should not be used in dishwasher or disinfector, as it may get discoloured.",
+        "tags": ["Aluminium", "Articulated", "Rubber Parts", "Autoclavable"]
+      },
+      "pl": {
+        "name": "Uchwyt / Rękojeść Lustra do Lusterek Fotograficznych",
+        "shortDescription": "Pozwala na robienie zdjęć w różnych pozycjach bez dotykania lustra",
+        "description": "Uchwyt pozwala robić zdjęcia w różnych pozycjach bez dotykania lustra i pomaga utrzymać koniuszki palców poza fotografią. Jest kompatybilny ze wszystkimi naszymi lustrami, które po prostu wsuwają się między części gumowe. Może być również używany z innymi lustrami o grubości 3mm. Jest wykonany z anodowanego aluminium stożkowego z przegubową częścią górną i czterema częściami gumowymi dla szybkiego wkładania/usuwania luster.",
+        "features": [
+          "Kompatybilny ze wszystkimi lustrami PhotoDent",
+          "Działa z innymi lustrami o grubości 3mm",
+          "Konstrukcja z anodowanego aluminium stożkowego",
+          "Przegubowa część górna",
+          "Cztery części gumowe dla szybkiego wkładania/usuwania",
+          "Obraca się o 70°",
+          "Autoklawowalny",
+          "Utrzymuje koniuszki palców poza fotografią"
+        ],
+        "specifications": {
+          "Length": "148mm",
+          "Diameter": "15-20mm",
+          "Weight": "107g",
+          "Rotation": "70°"
+        },
+        "care": "Może być autoklawowany, ale nie powinien być używany w zmywarce lub dezynfektorze, ponieważ może ulec odbarwieniu.",
+        "tags": ["Aluminium", "Przegubowy", "Części Gumowe", "Autoklawowalny"]
+      },
+      "es": {
+        "name": "Soporte de Espejo / Mango para Espejos Fotográficos",
+        "shortDescription": "Permite fotos en diferentes posiciones sin tocar el espejo",
+        "description": "El soporte permite tomar fotos en diferentes posiciones sin tocar el espejo y ayuda a mantener las puntas de los dedos fuera de la fotografía. Es compatible con todos nuestros espejos, que simplemente se deslizan entre las partes de goma. También puede usarse con otros espejos cuyo grosor sea de 3mm. Está hecho de aluminio anodizado cónico con parte superior articulada y cuatro partes de goma para inserción/extracción rápida de espejos.",
+        "features": [
+          "Compatible con todos los espejos PhotoDent",
+          "Funciona con otros espejos de 3mm de grosor",
+          "Construcción de aluminio anodizado cónico",
+          "Parte superior articulada",
+          "Cuatro partes de goma para inserción/extracción rápida",
+          "Gira 70°",
+          "Autoclavable",
+          "Mantiene las puntas de los dedos fuera de la fotografía"
+        ],
+        "specifications": {
+          "Length": "148mm",
+          "Diameter": "15-20mm",
+          "Weight": "107g",
+          "Rotation": "70°"
+        },
+        "care": "Puede ser autoclavado, pero no debe usarse en lavavajillas o desinfectador, ya que puede decolorarse.",
+        "tags": ["Aluminio", "Articulado", "Partes de Goma", "Autoclavable"]
+      }
+    },
+    "images": [
+      "/products/prod5-1.webp",
+      "/products/prod5-2.webp"
+    ],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-06",
+    "translations": {
+      "en": {
+        "name": "Product 06 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 06 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 06 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-07",
+    "translations": {
+      "en": {
+        "name": "Product 07 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 07 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 07 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-08",
+    "translations": {
+      "en": {
+        "name": "Product 08 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 08 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 08 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-09",
+    "translations": {
+      "en": {
+        "name": "Product 09 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 09 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 09 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-10",
+    "translations": {
+      "en": {
+        "name": "Product 10 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 10 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 10 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-11",
+    "translations": {
+      "en": {
+        "name": "Product 11 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 11 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 11 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-12",
+    "translations": {
+      "en": {
+        "name": "Product 12 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 12 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 12 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-13",
+    "translations": {
+      "en": {
+        "name": "Product 13 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 13 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 13 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-14",
+    "translations": {
+      "en": {
+        "name": "Product 14 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 14 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 14 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-15",
+    "translations": {
+      "en": {
+        "name": "Product 15 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 15 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 15 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-16",
+    "translations": {
+      "en": {
+        "name": "Product 16 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 16 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 16 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-17",
+    "translations": {
+      "en": {
+        "name": "Product 17 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 17 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 17 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-18",
+    "translations": {
+      "en": {
+        "name": "Product 18 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 18 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 18 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-19",
+    "translations": {
+      "en": {
+        "name": "Product 19 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 19 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 19 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  },
+  {
+    "slug": "product-20",
+    "translations": {
+      "en": {
+        "name": "Product 20 - Reserved",
+        "shortDescription": "This product slot is reserved for future use",
+        "description": "This product slot is reserved for future use. Edit this on GitHub to add your new product.",
+        "features": ["Reserved slot"],
+        "tags": ["Reserved"]
+      },
+      "pl": {
+        "name": "Produkt 20 - Zarezerwowany",
+        "shortDescription": "To miejsce jest zarezerwowane na przyszłość",
+        "description": "To miejsce jest zarezerwowane na przyszłość. Edytuj na GitHub, aby dodać nowy produkt.",
+        "features": ["Zarezerwowane miejsce"],
+        "tags": ["Zarezerwowane"]
+      },
+      "es": {
+        "name": "Producto 20 - Reservado",
+        "shortDescription": "Este espacio está reservado para uso futuro",
+        "description": "Este espacio está reservado para uso futuro. Edita en GitHub para agregar tu nuevo producto.",
+        "features": ["Espacio reservado"],
+        "tags": ["Reservado"]
+      }
+    },
+    "images": [],
+    "category": "accessories"
+  }
+]
