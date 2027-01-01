@@ -1,0 +1,57 @@
+{
+  "translations": {
+    "en": {
+      "title": "DISTRIBUTORS",
+      "whyTitle": "Why choose Photodent products?",
+      "whyDescription": "High-quality, durable and eco-friendly premium products that offer good value for money. We've replaced plastic retractors with durable metal ones, developed a mobile phone LED light made with durable metal alloys (with replaceable parts), and silicone contrasters also made from durable, thicker metal.",
+      "listTitle": "Current distributors:"
+    },
+    "pl": {
+      "title": "DYSTRYBUTORZY",
+      "whyTitle": "Dlaczego wybrać produkty Photodent?",
+      "whyDescription": "Wysokiej jakości, trwałe i przyjazne dla środowiska produkty premium, które oferują dobrą wartość za pieniądze. Zastąpiliśmy plastikowe retraktory trwałymi metalowymi, opracowaliśmy światło LED do telefonu komórkowego wykonane z trwałych stopów metali (z wymiennymi częściami) oraz silikonowe kontrastory również wykonane z trwałego, grubszego metalu.",
+      "listTitle": "Obecni dystrybutorzy:"
+    },
+    "es": {
+      "title": "DISTRIBUIDORES",
+      "whyTitle": "¿Por qué elegir productos Photodent?",
+      "whyDescription": "Productos premium de alta calidad, duraderos y ecológicos que ofrecen una buena relación calidad-precio. Hemos reemplazado los retractores de plástico con otros metálicos duraderos, desarrollado una luz LED para teléfono móvil hecha con aleaciones metálicas duraderas (con piezas reemplazables) y contrastores de silicona también hechos de metal más grueso y duradero.",
+      "listTitle": "Distribuidores actuales:"
+    }
+  },
+  "distributors": [
+    {
+      "country": {
+        "en": "United Kingdom",
+        "pl": "Wielka Brytania",
+        "es": "Reino Unido"
+      },
+      "name": "UK Dentistry Ltd",
+      "web": "www.UKdentistry.co.uk",
+      "tel": "0044 207 871 0727",
+      "email": ""
+    },
+    {
+      "country": {
+        "en": "Poland",
+        "pl": "Polska",
+        "es": "Polonia"
+      },
+      "name": "NEVADENT Sp. z o.o",
+      "web": "www.nevadent.pl",
+      "tel": "+48 42 255 55 44",
+      "email": "nevadent@nevadent.pl"
+    },
+    {
+      "country": {
+        "en": "Spain",
+        "pl": "Hiszpania",
+        "es": "España"
+      },
+      "name": "Proclinic SAU",
+      "web": "www.proclinic.es",
+      "tel": "900393939",
+      "email": "proclinic@proclinic.es"
+    }
+  ]
+}
